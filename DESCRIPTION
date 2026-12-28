@@ -1,0 +1,12 @@
+Package: homecalculators
+Type: Package
+Title: Pure-Math Residential Trade Calculators and OHQS v1.10.0 Validators
+Version: 1.0.0
+Authors@R: person(given = "InstaBids Labs, Inc.", role = c("aut", "cre", "cph"), email = "opensource@instabids.ai")
+Description: Zero-dependency R package implementing 36 pure-math residential trade geometry, sizing, and material-quantity calculators with 14-language numeric parity plus offline Open Home Quote Standard (OHQS v1.10.0) bilingual form, 5-module pack, and municipal permit-overlay validators. Computes physical quantities and structured scope validation only, with zero invented dollar prices.
+License: MIT + file LICENSE
+URL: https://github.com/instabids/home-calculators-r, https://instabids.ai/us/calculators
+BugReports: https://github.com/instabids/home-calculators-r/issues
+Depends: R (>= 4.1.0)
+Encoding: UTF-8
+RoxygenNote: 7.3.2

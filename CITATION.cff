@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this R package in data journalism, academic research, or engineering workflows, please cite it using these metadata."
+type: software
+title: "InstaBids Home Project Calculators (R)"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: MIT
+repository-code: "https://github.com/instabids/home-calculators-r"
+url: "https://instabids.ai/us/calculators"
+authors:
+  - name: "InstaBids Labs, Inc."
+    website: "https://instabids.ai"
+keywords:
+  - r-package
+  - rstats
+  - construction-calculator
+  - open-home-quote-standard
+  - open-data
+  - home-improvement
+abstract: "Zero-dependency R package implementing 36 pure-math residential trade geometry, sizing, and material-quantity calculators with 14-language numeric parity plus offline OHQS v1.10.0 bilingual form, 5-module pack, and municipal city-overlay validators. Physical quantities only — zero invented dollar prices."

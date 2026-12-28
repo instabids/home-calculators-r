@@ -1,0 +1,21 @@
+name: R CMD Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "4.4.2"
+      - name: Build and run R CMD check
+        run: |
+          R CMD build .
+          R CMD check --no-manual homecalculators_1.0.0.tar.gz
+          R CMD INSTALL homecalculators_1.0.0.tar.gz
+          Rscript tests/test_calculators.R

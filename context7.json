@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "InstaBids Home Project Calculators (R)",
+  "description": "Zero-dependency R package (homecalculators) implementing 36 pure-math residential sizing calculators with 14-language parity plus offline OHQS v1.10.0 bilingual form, 5-module pack, and municipal permit-overlay validators. Physical quantities only — zero invented dollar prices.",
+  "folders": ["R", "tests", "man"],
+  "excludeFolders": [".git"],
+  "rules": [
+    "Keep zero external R runtime dependencies (base R >= 4.1.0 only).",
+    "Pass R CMD build, R CMD check --no-manual, and Rscript tests/test_calculators.R cleanly.",
+    "Never invent or estimate dollar prices; compute physical geometry, sizing, material quantities, and structured OHQS v1.10.0 scope validation only."
+  ]
+}
